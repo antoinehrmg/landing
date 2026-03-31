@@ -1,0 +1,193 @@
+/* Corps de la page */
+body {
+    background-color: #B0B0B0;
+    font-family: Arial, sans-serif;
+    color: #1F3A93;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 20px;
+}
+
+/* Titres */
+h1, h2, h3 {
+    font-family: Helvetica, sans-serif;
+    color: #27AE60;
+    margin-bottom: 10px;
+}
+
+h1 { font-size: 30px; }
+h2 { font-size: 24px; }
+h3 { font-size: 20px; }
+
+/* Liens */
+a {
+    color: #E74C3C;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #27AE60;
+}
+
+/* Listes */
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.list-inline > li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.img-circle {
+    border-radius: 50%;
+    width: 130px;
+    border: 3px solid #27AE60;
+}
+
+.img-shadowed {
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Container principal */
+.container {
+    width: 700px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Cartes blanches */
+.card-white {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    background-color: #E74C3C;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #27AE60;
+}
+
+/* Boutons bleus */
+.btn-blue {
+    display: inline-block;
+    background-color: #3498DB;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-blue:hover {
+    background-color: #2980B9;
+}
+
+/* Banner (CORRIGÉ) */
+.banner {
+    padding: 150px 0;
+    text-align: center;
+    background-image:
+        linear-gradient(-225deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.1) 50%),
+        url('../image/background.jpg'); /* CHEMIN CORRECT */
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.banner h2 {
+    font-size: 30px;
+    font-weight: lighter;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* Grille de cartes */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card {
+    flex-basis: 250px;
+    flex-grow: 1;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    flex-grow: 1;
+    padding-left: 20px;
+    color: #27AE60;
+    margin: 0;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 18px; }
+    
+    .img-circle { width: 100px; }
+
+    .list-inline > li { 
+        display: block; 
+        padding: 5px 0; 
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card h3 {
+        padding-left: 0;
+        margin-top: 10px;
+    }
+}
